@@ -1,8 +1,8 @@
 /* =========================================================
-   CONFIGURACIÓN DE LA EMPRESA – MAXAN Soluciones
+   CONFIGURACIÓN DE LA EMPRESA – MAXAN Certificaciones
    ========================================================= */
 window.EMPRESA = {
-  nombre: 'MAXAN Soluciones',
+  nombre: 'MAXAN Certificaciones',
   razonSocial: 'MAXAN Soluciones, S.A. de C.V.',   // el pie de página no agrega punto final
   logo: '/logo.png',                 // logo MAXAN Certificaciones
   colorPrincipal: '#1c680c',         // verde oscuro del logo MAXAN
