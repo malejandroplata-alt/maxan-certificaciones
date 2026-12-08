@@ -4,7 +4,7 @@
 window.EMPRESA = {
   nombre: 'MAXAN Soluciones',
   razonSocial: 'MAXAN Soluciones, S.A. de C.V.',   // el pie de página no agrega punto final
-  logo: '/logo.png',                 // logo MAXAN Soluciones
+  logo: '/logo.png',                 // logo MAXAN Certificaciones
   colorPrincipal: '#1c680c',         // verde oscuro del logo MAXAN
   colorAcento: '#6fb52c',            // verde claro del logo MAXAN
   sitioWeb: '/',                     // si MAXAN tiene página web, pon aquí su dirección
@@ -15,14 +15,14 @@ window.EMPRESA = {
   menu: [
     { texto: 'Verificar certificado', url: '/' },
     { texto: 'WhatsApp', url: 'https://wa.me/527225316290' },
-    { texto: 'Contacto', url: 'mailto:informes@maxansoluciones.com' }
+    { texto: 'Contacto', url: 'mailto:informes@maxan.com.mx' }
   ],
 
   contacto: {
     direccion: 'Ex Hacienda Barbabosa 100-A, Col. San Miguel Zinacantepec, C.P. 51357, Estado de México',
     telefono: '+52 722 531 6290',
     whatsapp: '527225316290',
-    email: 'informes@maxansoluciones.com'
+    email: 'informes@maxan.com.mx'
   },
   avisoPrivacidad: '/aviso-privacidad.html',
 
