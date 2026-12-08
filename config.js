@@ -3,7 +3,7 @@
    ========================================================= */
 window.EMPRESA = {
   nombre: 'MAXAN Certificaciones',
-  razonSocial: 'MAXAN Soluciones, S.A. de C.V.',   // el pie de página no agrega punto final
+  razonSocial: 'MAXAN Certificaciones, S.A. de C.V.',   // el pie de página no agrega punto final
   logo: '/logo.png',                 // logo MAXAN Certificaciones
   colorPrincipal: '#1c680c',         // verde oscuro del logo MAXAN
   colorAcento: '#6fb52c',            // verde claro del logo MAXAN
